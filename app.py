@@ -355,7 +355,10 @@ movies = pd.DataFrame(pickle.load(open("movies_dict.pkl", "rb")))
 similarity = pickle.load(open("similarity.pkl", "rb"))
 
 st.set_page_config(page_title="Movie Recommender", layout="wide")
-st.title("🎬 Movie Recommendation System")
+st.markdown(
+    "<h1 style='text-align: center;'>🎬 Movie Recommendation System</h1>",
+    unsafe_allow_html=True
+)
 
 selected = st.selectbox("Select a movie", movies["title"].values)
 
